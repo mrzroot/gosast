@@ -5,7 +5,7 @@
   "description": "A calm browser toy: tear the page you are looking at into paper strips, sweep them, glue them back.",
   "license": "MIT",
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test tests/*.test.js",
     "build": "node scripts/build.mjs",
     "e2e": "xvfb-run -a node e2e/run.mjs",
     "lint:firefox": "npx --yes web-ext lint --source-dir dist/firefox"

@@ -1,4 +1,4 @@
-// Unit tests for the tearing geometry and physics. Run: node --test tests/
+// Unit tests for the tearing geometry and physics. Run: npm test
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
